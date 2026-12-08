@@ -1,7 +1,7 @@
 def fun():
     print("test")
 def fun1():
-    print("test11111")
+    print("hello")
 
 fun()
 fun1()
